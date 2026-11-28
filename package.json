@@ -1,0 +1,38 @@
+{
+  "bin": {
+    "jp-proof": "src/cli.js"
+  },
+  "description": "Offline, rule-based proofreader for Japanese text: mixed です・ます/plain style, inconsistent punctuation, full-width alphanumerics, doubled particles, unbalanced brackets, over-long sentences and stray spaces. Zero dependencies, no dictionary, no API calls.",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "src",
+    "examples",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "japanese",
+    "proofreading",
+    "linter",
+    "style-check",
+    "desu-masu",
+    "textlint-alternative",
+    "cli",
+    "zero-dependency",
+    "offline"
+  ],
+  "license": "MIT",
+  "name": "jp-proof",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/duyduc07b4-glitch/jp-proof.git"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "type": "module",
+  "version": "0.1.0",
+  "author": "Nguyen Duy Duc"
+}
